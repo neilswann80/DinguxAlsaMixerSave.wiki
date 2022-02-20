@@ -6,10 +6,10 @@ Grab my versions of `S91alsaSettings` and `alsactl` from:
 https://github.com/neilswann80/DinguxAlsaMixerSave/releases/tag/alamixer
 
 First, you need to put the script on the primary (OpenDingux) card:
-Place the card in a usb reader connected to linux
-Two partitions should get mounted, we want the larger 2GB ish one
+Place the card in a usb reader connected to linux.
+Two partitions should get mounted, we want the larger 2GB ish one.
 Copy `S91alsaSettings` to `/media/data/local/etc`
-right click on the etc folder and choose open in terminal
+Right-click on the etc folder and choose open in terminal
 then type:
 `sudo mv ./S91alsaSettings ./init.d`
 (if it prompts for a password on a linux live usb it should be blank)
